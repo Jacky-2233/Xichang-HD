@@ -1,0 +1,61 @@
+Xichang HD 8.2.0  ·  西昌高清发射场
+KSP 1.12.5  /  Kerbal Konstructs  /  Sol Real  /  KIU KCLV
+
+安装
+
+1. 先让 KSP 1.12.5、ModuleManager、实尺 Sol 与 Kerbal Konstructs 及其各自的前置正常运行。场景以 Sol 的 Earth 为目标。未测试小比例 Sol、其他行星包或 EVE 体积云组合。
+2. 安装含 CZ3_Launch_Pad 的 KIU 中国运载火箭包 KCLV 及其依赖，并采用与游戏相符的实尺配置。本包不含 KIU。Textures Unlimited 可选，缺省使用 KSP 的法线和高光材质。
+3. 退出游戏。升级前将旧 XichangHD 整个备份到游戏目录外。旧的独立版 XSLCLinks、XSLCCrown 和 XSLCShell 如有安装，也需移出 GameData，避免重叠。
+4. 将压缩包里的 GameData 合并到 KSP 根目录。确认路径为 GameData/XichangHD/XSLCArtPad.mu，只有一层 GameData。保留一份 XichangHD 后重新启动。
+5. 在 VAB 打开 Kerbal Konstructs 的 VAB 发射点列表。选 Xichang HD 2 进入二号工位，选 Xichang HD 进入三号工位。要用带灯的圆台，在结构分类搜索 XSLC，将 XSLC-2/3 西昌二、三号灯光发射架连接在火箭底部。此部件已引用 KIU 圆台，只装一个。旧存档沿用 XSLC3LightPad 内部名称。
+
+操作
+
+两个工位各有一台黑色六键控制柜。二号柜在圆台外侧、轨道旁边，三号柜在圆台楼梯右侧。请退出 KK 编辑模式，点英文牌面。两台共用状态，等动画结束后再点即可反向。
+
+  左上  DECKS    6 秒    内层平台和外层蒙皮一起开合
+  右上  ARMS     3 秒    三组红色桁架臂及弧段
+  左中  CRANE    5 秒    顶部吊车转动
+  右中  TOWER 2  8 秒    二号活动勤务塔沿轨道平移，前方固定钢架不动
+  左下  SWING 2  9 秒    固定钢架上的五对回转平台与九层红臂联动开合
+  右下  HOIST 2  6 秒    活动塔上的吊钩先升起，小车沿桥架向外移动
+
+二号工位初始为发射姿态。若用过 TOWER 2 或 SWING 2，请在分级前确认蓝白塔在轨道远端、回转平台和红臂已退到两侧。三号工位依次点击 DECKS、ARMS 和 CRANE，等平台、机械臂和吊车让开。按钮不随分级自动动作，点火与发射架分离使用 KSP 分级。对大尺寸载具请先核对间隙。
+
+白天场区灯关闭，夜间 46 盏场区灯自动开启。底座另外 4 盏灯由部件菜单或灯光动作组统一开关。
+
+常见问题
+
+• 找不到发射点时检查 Sol、KK、ModuleManager 及目录层级。检查 KK 中的 Xichang HD 2 和 Xichang HD。KSCSwitcher 中的原有条目保持原位。为配合山谷画面，独立场景位于 Sol 默认参照点西北约 48 游戏公里处。
+• 如能找到发射场却找不到发射架，检查是否安装完整的 KCLV 和 Parts/LaunchPads/CZ3LAUNCHPAD/CZ3_Launch_Pad.mu。
+• 贴图过糊时，显存允许可将纹理质量调至全分辨率。夜景会受每像素光源数、反射和天空插件影响。
+• 三号塔的活动平台、红臂和吊车以演示动画为主。二号活动塔与回转平台有随动碰撞盒，按键不会自动联动发射时序。细管、栏杆和远景植被用于布景。部分宣传图中的二号样箭仅作 Blender 比例对照。游戏包不带载具或存档。两个工位均用原版探测器和固推测试了进场、点火与升空，包括带灯发射架的分离。未逐一验证所有 KIU 构型或入轨。
+• 卸载前先备份存档，保留使用发射架的载具所需的部件。退出游戏后将 GameData/XichangHD 移到游戏目录外即可。如需回退，把之前备份的文件夹放回原位。
+
+ENGLISH
+
+1. Set up KSP 1.12.5, ModuleManager, real-scale Sol, Kerbal Konstructs and their dependencies. Install KIU KCLV with the CZ3_Launch_Pad model and the matching real-scale settings. Textures Unlimited is optional.
+2. Close KSP. Back up any previous XichangHD folder outside the game. Remove legacy standalone XSLCLinks, XSLCCrown or XSLCShell copies from GameData if present.
+3. Merge the ZIP's GameData into the KSP root folder. Confirm that GameData/XichangHD/XSLCArtPad.mu exists. Restart KSP.
+4. In the VAB, open the Kerbal Konstructs list. Choose Xichang HD 2 for Pad 2 or Xichang HD for Pad 3. Search for XSLC in Structural to mount the shared XSLC-2/3 lighted deck. Install only one base. The internal part ID remains XSLC3LightPad.
+5. Leave KK edit mode. Find a black six-key cabinet just beyond the rail at Pad 2 or to the right of the Pad 3 stairs. The panels share state. Click again after the motion ends to reverse.
+   Pad 2 starts clear. TOWER 2 brings the blue and white building forward with its crane and four lights. SWING 2 closes the five gallery pairs and deploys the red arms. HOIST 2 moves the bridge trolley and hook. Before staging, park the building at the far end and fold the galleries and arms back.
+   Pad 3 uses DECKS, ARMS and CRANE. Open both platform layers, retract the arms, then turn the overhead crane clear. Check that your craft fits. Use KSP staging for ignition and clamp release.
+6. The site lights switch automatically. The four deck lights share the part menu switch and the Lights action group. The optional TU configuration adds metal and smoothness maps. Hardware, lighting and graphics settings influence the result.
+7. The KK site is placed in a scenic valley about 48 game kilometres northwest of the Sol reference. The KSCSwitcher entry is unchanged. Some moving parts are visual only. Fine trim and distant terrain do not have full collision geometry. Offline previews include a separate reference vehicle. No craft or save files are bundled. The controls are manual. A stock probe and booster were flown from both pads, including releases from the lighted KIU deck. This checks initial ascent. Individual KIU builds, orbital flight, EVE clouds and other planet scales remain unverified.
+8. To uninstall, back up your saves and check for vessels that require the deck part. Close KSP and move GameData/XichangHD outside the game. Restore your original backup to roll back.
+
+DEPENDENCIES  /  依赖项目
+
+Sol Real            https://github.com/RSS-Reborn/Sol-Configs/wiki
+Kerbal Konstructs   https://github.com/KSP-RO/Kerbal-Konstructs/releases
+ModuleManager       https://github.com/sarbian/ModuleManager/releases
+KIU KCLV            https://spacedock.info/mod/3143/KIU%20Chinese%20Launch%20Vehicle%20Pack
+KIU source          https://github.com/Armo00/KIU-Pack
+Textures Unlimited  https://github.com/KSPModStewards/TexturesUnlimited/releases
+
+Support  /  反馈
+https://github.com/Jacky-2233/Xichang-HD/issues
+
+Credits and terms  /  素材来源与许可
+CREDITS.md  ·  LICENSE.txt

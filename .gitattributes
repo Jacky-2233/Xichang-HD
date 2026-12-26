@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.mu binary
+*.dds binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+GameData/** -text
+LICENSE.txt -text
+INSTALL.txt -text
+CHANGELOG.md -text
+CREDITS.md -text
+SHA256SUMS.txt -text

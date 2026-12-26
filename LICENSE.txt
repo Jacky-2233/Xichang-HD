@@ -1,0 +1,39 @@
+Xichang HD 8.2.0   /   西昌高清发射场
+Jacky (Jacky-2233)   ·   https://github.com/Jacky-2233/Xichang-HD
+
+ORIGINAL WORK  /  原创部分
+
+All rights reserved for the project's original work, except as indicated below. Players may download, install and use Xichang HD in Kerbal Space Program. For permission to redistribute or republish the original models or textures, please contact the author via the project page. No restriction here overrides a third-party licence.
+
+除下文另有说明外，本项目原创部分保留所有权利。玩家可下载、安装并在 Kerbal Space Program 中使用本模组。如需另行发布原创模型或贴图，请通过项目页联系作者。第三方素材继续适用各自的许可。
+
+CREDITS  /  来源
+
+• Jacky · XSLC Art. The two sites, site-specific geometry and animations, signs, lighting, paths, game configuration and material integration were made for this scenery project with AI assistance. The KK site entry follows the configuration used by the author's Jiuquan HD project. This download includes no Jiuquan tower meshes.
+  西昌场景与动画使用 AI 辅助制作。Kerbal Konstructs 站点配置沿用作者酒泉 HD 项目的字段格式。安装包未收录酒泉塔架网格。
+  https://github.com/Jacky-2233/Jiuquan-HD
+
+• Poly Haven and its contributors · CC0 1.0. The project uses surface materials and some offline preview assets. Adaptations include texture atlases, colour variation, normal maps, surface masks and vegetation. See CREDITS.md for links and for the distinction between game files and preview material.
+  场地和建筑使用 Poly Haven 的 CC0 素材。处理包括拼图集、配色、法线、表面遮罩和植被。各项链接和实际用途见 CREDITS.md。
+  https://polyhaven.com/license
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+• KCLV by the KIU team · Armo (Armo00), Launcelot and Old_Copper. XSLC3LightPad.cfg references the separately installed CZ3_Launch_Pad through KSP's MODEL system. The compatibility part configuration, including its additional lamp settings, is provided under CC BY-NC-SA 4.0. The KIU models, textures and plugins remain separate.
+  发射架配置引用另行安装的 KIU 模型。XSLC3LightPad.cfg 结合本场景所需的灯光、菜单和挂接设置，按 CC BY-NC-SA 4.0 提供。安装包未附带 KIU 模型、贴图或插件。
+  https://github.com/Armo00/KIU-Pack
+  https://spacedock.info/mod/3143
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+• Sol by ballisticfox and RSS-Reborn contributors. Sol is installed separately. Its Earth scene provided in-game terrain and colour references. Xichang HD includes a locally modelled foreground and its own generated canopy texture and scatter mask. The site position is a visual adaptation for the game. No Sol height or colour DDS files are included.
+  Sol 的地貌和色调用于游戏场景适配。近山网格、林冠贴图和植被遮罩在项目内生成。安装包未收录 Sol 原始高程图和卫星贴图。
+  https://github.com/RSS-Reborn/Sol-Configs/blob/main/Sol-Configs/Credits-License.md
+  https://github.com/RSS-Reborn/Sol-LaunchSites
+
+• Lettering and emblems. The XSLC strokes on the mobile tower were drawn for this model. Fixed signs also use lettering made with KaiTi (SimKai), SimHei and Arial Bold. No font files are included. The insignia were redrawn from visual references for identification. Marks and emblems belong to their respective owners.
+  活动塔的 XSLC 字母为模型单独绘制。固定字牌的制作也用到了楷体、黑体和 Arial Bold。包内没有字体文件。圆徽按外观参考重绘，标识权利归各权利人所有。
+
+• KSP, Kerbal Konstructs, ModuleManager, KIU, Sol, Kopernicus, Parallax Continued, Scatterer, Textures Unlimited and other dependencies remain subject to their own terms. Images and videos on the project pages may show separately installed mods. Previews featuring KIU or Sol are supplied for non-commercial use under CC BY-NC-SA 4.0 with the project and asset credits above, to the extent those rights are held by the project. Separate rights in the underlying game and marks remain with their owners. The download excludes reference photos, news footage, third-party game libraries and save files.
+  含 KIU 或 Sol 内容的预览按上述署名和 CC BY-NC-SA 4.0 许可提供，以项目有权许可的范围为限。游戏本体与标志保留各自权利。原始照片、新闻画面、第三方程序库和游戏存档均未打包。
+
+This is an unofficial game mod. No endorsement by the launch centre, a space agency, a game publisher or the authors of another mod is implied.
+本项目是非官方游戏模组，与发射场、航天机构及游戏发行方没有隶属关系。

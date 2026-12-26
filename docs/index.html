@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西昌高清发射场 · Xichang HD for KSP</title>
+<meta name="description" content="Launch from Xichang HD Pad 2 or Pad 3 in Kerbal Space Program. 两个西昌工位、可操作塔架和场区灯光，适配实尺 Sol。">
+<meta name="theme-color" content="#111817">
+<meta property="og:image" content="https://jacky-2233.github.io/Xichang-HD/media/valley.jpg">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<nav>
+<a class="brand" href="#top"><img width="45" height="40" src="mark.svg" alt="">XICHANG HD</a>
+<a class="opt" href="#pads" data-en="Launch pads">发射工位</a>
+<a href="#demo" data-en="Gameplay">实机演示</a>
+<a class="opt" href="#install" data-en="Setup">安装</a>
+<button id="lang" type="button" lang="en">English</button>
+</nav>
+<main>
+<header class="hero">
+<div>
+<div class="eyebrow">KSP 1.12.5 &nbsp; / &nbsp; XSLC &nbsp; / &nbsp; 8.2.0</div>
+<h1><span data-en="Xichang">西昌</span> <span data-en="Launch Center">卫星发射中心</span><small data-en="Two working pads in the same valley">西昌高清发射场 · 双工位版</small></h1>
+<p data-en="Launch from Pad 2 or Pad 3 on real-scale Sol. Operate both towers from either cabinet and watch the lights come on at sunset.">在实尺 Sol 的山谷里，从二号或三号工位发射。站在任一控制柜前，都能操作两座塔架。日落时，厂房、道路和塔架的灯会自动亮起。</p>
+<div class="row"><a class="primary" href="https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg><span data-en="Download ZIP">下载游戏包</span></a>
+<a href="#install" data-en="Setup guide ↓">安装说明 ↓</a></div>
+<div class="edition">239.5 MB &nbsp; · &nbsp; <a href="https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0.zip.sha256">SHA-256</a> &nbsp; · &nbsp; <a href="https://github.com/Jacky-2233/Xichang-HD/releases/tag/v8.2.0">GitHub</a></div>
+</div>
+<figure>
+<img fetchpriority="high" src="media/valley.jpg" alt="二号工位钢架与蓝白活动塔，背景为山谷" data-alt="Pad 2 steel frame and blue and white tower in the valley">
+<figcaption data-en="Blender study of Pad 2. The KIU vehicle is a scale reference and is supplied separately.">二号工位的 Blender 预览。KIU 样箭用于比例对照，需另行安装。</figcaption>
+</figure>
+</header>
+<ul class="badges"><li>Sol Real</li><li>Kerbal Konstructs</li><li>ModuleManager</li><li>KIU KCLV</li><li class="option" data-en="Optional · Textures Unlimited">可选 · Textures Unlimited</li></ul>
+<section id="pads">
+<div class="heading"><div><span class="num">01 &nbsp; / &nbsp; VAB</span>
+<h2 data-en="Choose a launch pad">在装配间选工位</h2></div><span class="tag" data-en="KSP FLIGHT CAPTURES">KSP 实机发射画面</span></div>
+<div class="story">
+<article><img loading="lazy" src="media/launch2.jpg" alt="二号工位实机升空" data-alt="KSP launch at Pad 2"><h3 data-en="Pad 2 · Xichang HD 2">二号工位 · Xichang HD 2</h3>
+<p data-en="Starts clear. If you bring the mobile tower forward or close the galleries, use TOWER 2 and SWING 2 to park them again before staging. HOIST 2 operates the hook and trolley.">进场时活动塔已退到远端。演示过动画的话，分级前用 TOWER 2 和 SWING 2 让开塔身、回转平台和红臂。HOIST 2 控制吊钩与小车。</p></article>
+<article><img loading="lazy" src="media/launch3.jpg" alt="三号工位实机升空" data-alt="KSP launch at Pad 3"><h3 data-en="Pad 3 · Xichang HD">三号工位 · Xichang HD</h3>
+<p data-en="Select the original site name. Open both layers with DECKS, retract the red trusses with ARMS and turn the overhead crane clear with CRANE. Stage once the path is clear.">使用原来的站名。依次点 DECKS 展开内外平台、ARMS 收回红臂、CRANE 转开顶部吊车。确认火箭上方已让开再分级。</p></article>
+</div>
+</section>
+<section id="compare">
+<div class="heading"><div><span class="num">02 &nbsp; / &nbsp; KSP</span>
+<h2 id="cmpHead">回转平台与红臂</h2></div>
+<div class="tabs"><button type="button" data-mode="0" aria-pressed="true" data-en="Galleries">回转平台</button><button type="button" data-mode="1" aria-pressed="false" data-en="Tower">活动塔</button><button type="button" data-mode="2" aria-pressed="false" data-en="Day / night">昼夜照明</button></div></div>
+<div class="compare">
+<img id="right" src="media/closed.jpg" alt=""><img id="left" src="media/open.jpg" alt="">
+<div class="line"><div class="knob" aria-hidden="true">↔</div></div>
+<span class="corner" id="leftLabel">退回塔侧</span><span class="corner" id="rightLabel">向中心合拢</span>
+<input id="slider" type="range" min="0" max="100" value="51" aria-label="拖动对比" aria-describedby="compareNote">
+</div>
+<div class="bar"><p id="compareNote"></p><a href="media/open.jpg" id="full" data-en="View first frame ↗">查看左侧原图 ↗</a></div>
+</section>
+<section id="demo">
+<div class="heading"><div><span class="num">03 &nbsp; / &nbsp; 00:50</span><h2 data-en="Six switches in action">六个开关怎么用</h2></div>
+<a href="https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0-Gameplay.mp4" class="tag" data-en="FULL VIDEO ↗">下载高清演示 ↗</a></div>
+<div class="player">
+<video id="movie" preload="metadata" controls playsinline muted poster="media/ingame.jpg" src="media/tour.mp4" aria-label="KSP"></video>
+<div class="chapters"><button class="ch" type="button" data-t="0"><time datetime="PT0S">00:00</time><span data-en="Valley lights">场区亮灯</span></button>
+<button class="ch" type="button" data-t="3"><time datetime="PT3S">00:03</time><span data-en="Open decks">展开平台</span></button>
+<button class="ch" type="button" data-t="10"><time datetime="PT10S">00:10</time><span data-en="Retract arms">收回红臂</span></button>
+<button class="ch" type="button" data-t="14"><time datetime="PT14S">00:14</time><span data-en="Roof crane">转开塔吊</span></button>
+<button class="ch" type="button" data-t="20"><time datetime="PT20S">00:20</time><span data-en="Mobile tower">移动活动塔</span></button>
+<button class="ch" type="button" data-t="29"><time datetime="PT29S">00:29</time><span data-en="Deck lighting">圆台灯光</span></button>
+<button class="ch" type="button" data-t="33"><time datetime="PT33S">00:33</time><span data-en="Platforms and arms">回转平台与红臂</span></button>
+<button class="ch" type="button" data-t="43"><time datetime="PT43S">00:43</time><span data-en="Bridge hoist">吊钩与小车</span></button></div></div>
+<p class="caption" data-en="Silent KSP model demonstration with Textures Unlimited. The two VAB launch captures above show live flights.">KSP 引擎中的无声演示，已开启 Textures Unlimited。上方两张发射画面来自实际飞行。</p>
+</section>
+<section id="details">
+<div class="heading"><div><span class="num">04 &nbsp; / &nbsp; XSLC</span><h2 data-en="A closer look">从塔脚看到桥架</h2></div>
+<span class="tag" data-en="SELECT AN IMAGE TO EXPAND">点击图片查看细节</span></div>
+<div class="details">
+<button class="detail" type="button"><img src="media/pipes.jpg" loading="lazy" alt=""><span class="tag">KSP</span><span class="label" data-en="Pipe returns at the tower foot">固定钢架下的管束回弯</span></button>
+<button class="detail" type="button"><img src="media/latin.jpg" loading="lazy" alt=""><span class="tag">KSP</span><span class="label" data-en="XSLC markings on the tower">活动塔的 XSLC 字样</span></button>
+<button class="detail" type="button"><img src="media/ingame-bridge.jpg" loading="lazy" alt=""><span class="tag">KSP</span><span class="label" data-en="Trolley and hook">桥架下方的行车吊钩</span></button>
+<button class="detail" type="button"><img src="media/bridge.jpg" loading="lazy" alt=""><span class="tag">Blender</span><span class="label" data-en="The upper crane bridge">活动塔顶部的桥架</span></button>
+<button class="detail" type="button"><img src="media/decks-detail.jpg" loading="lazy" alt=""><span class="tag">Blender</span><span class="label" data-en="Gallery pairs and steelwork">回转平台与钢架</span></button>
+<button class="detail" type="button"><img src="media/cutout.jpg" loading="lazy" alt=""><span class="tag">Blender</span><span class="label" data-en="Inside the closed galleries">合拢后的弧形开口</span></button>
+</div>
+<dialog id="viewer" aria-labelledby="title"><div class="bar"><button id="prev" type="button" aria-label="上一张 / Previous">←</button><span id="title"></span><button id="next" type="button" aria-label="下一张 / Next">→</button><button id="dismiss" type="button" aria-label="关闭 / Close">×</button></div><img id="enlarged" alt=""></dialog>
+</section>
+<section id="install" class="install">
+<div><span class="num">05 &nbsp; / &nbsp; GAMEDATA</span><h2 data-en="Installation">安装与使用</h2>
+<ol>
+<li data-en="Set up KSP 1.12.5, ModuleManager, real-scale Sol, Kerbal Konstructs, KIU KCLV and their dependencies. Install TU if desired.">准备好 KSP 1.12.5、ModuleManager、实尺 Sol、Kerbal Konstructs、KIU KCLV 及其前置。TU 可选。</li>
+<li><span data-en="Close the game. Back up the old folder outside KSP and merge the ZIP’s GameData into the game root. Check for">退出游戏，先将旧版移到游戏目录外备份。把压缩包里的 GameData 合并到游戏根目录，确认存在</span> <code>GameData/XichangHD/XSLC2Pad.mu</code></li>
+<li data-en="Select the site in the VAB’s KK menu. Search for XSLC under Structural to use the lighted KIU deck. Fit one base only. Use the part menu or Lights action group for its four lamps.">在装配间的 KK 菜单选择发射场。想用灯光圆台，就在结构分类搜索 XSLC。只装一个底座，通过部件菜单或灯光动作组开关四盏底座灯。</li>
+</ol>
+<p class="warning" data-en="Tested through initial ascent with a stock probe and booster. Individual KIU craft, alternate planet scales and EVE clouds may differ. Placement follows Sol terrain. KSCSwitcher is unchanged.">两处均用原版探测器和固推完成越塔测试。不同 KIU 构型、行星比例和 EVE 云效尚未逐一测试。场景按 Sol 地形适配，KSCSwitcher 原条目保留。</p>
+<div class="more"><a href="https://github.com/Jacky-2233/Xichang-HD/blob/main/INSTALL.txt" data-en="Dependencies &amp; guide ↗">依赖与安装说明 ↗</a><a href="https://github.com/Jacky-2233/Xichang-HD/issues" data-en="Report an issue ↗">反馈问题 ↗</a></div>
+</div>
+<figure><img loading="lazy" src="media/panel.jpg" alt="实机六键操作柜" data-alt="In-game shared six-switch panel"><figcaption data-en="Either console works. Leave KK edit mode. Click again after the animation finishes to reverse.">两台控制柜共用状态。退出 KK 编辑模式，点击英文按键。动作结束后可再点一次反向操作。</figcaption></figure>
+</section>
+</main>
+<footer><span data-en="Jacky · AI-assisted game scenery · Unofficial project">Jacky · AI 辅助制作 · 非官方游戏场景</span>
+<div class="row"><a href="https://github.com/Jacky-2233/Xichang-HD">GitHub</a><a href="https://spacedock.info/mod/5041/Xichang%20HD">SpaceDock</a><a href="https://github.com/Jacky-2233/Xichang-HD/blob/main/CREDITS.md" data-en="Credits">素材署名</a><a href="https://github.com/Jacky-2233/Xichang-HD/blob/main/LICENSE.txt" data-en="License">许可</a><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></div></footer>
+<script src="gallery.js"></script>
+</body>
+</html>
