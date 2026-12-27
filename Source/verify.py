@@ -31,8 +31,8 @@ def check(root, listing):
         elif digest(target) != wanted:
             problems.append("Modified " + name)
         names.add(path.name)
-    if len(names) != 47:
-        raise ValueError("Expected a manifest for Xichang HD 8.2.0")
+    if len(names) != 49:
+        raise ValueError("Expected a manifest for Xichang HD 8.2.1")
     if folder.is_dir():
         for path in sorted(folder.rglob("*")):
             if path.is_file() and path.relative_to(folder).as_posix() not in names:

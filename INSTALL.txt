@@ -1,4 +1,4 @@
-Xichang HD 8.2.0  ·  西昌高清发射场
+Xichang HD 8.2.1  ·  西昌高清发射场
 KSP 1.12.5  /  Kerbal Konstructs  /  Sol Real  /  KIU KCLV
 
 安装
@@ -8,6 +8,10 @@ KSP 1.12.5  /  Kerbal Konstructs  /  Sol Real  /  KIU KCLV
 3. 退出游戏。升级前将旧 XichangHD 整个备份到游戏目录外。旧的独立版 XSLCLinks、XSLCCrown 和 XSLCShell 如有安装，也需移出 GameData，避免重叠。
 4. 将压缩包里的 GameData 合并到 KSP 根目录。确认路径为 GameData/XichangHD/XSLCArtPad.mu，只有一层 GameData。保留一份 XichangHD 后重新启动。
 5. 在 VAB 打开 Kerbal Konstructs 的 VAB 发射点列表。选 Xichang HD 2 进入二号工位，选 Xichang HD 进入三号工位。要用带灯的圆台，在结构分类搜索 XSLC，将 XSLC-2/3 西昌二、三号灯光发射架连接在火箭底部。此部件已引用 KIU 圆台，只装一个。旧存档沿用 XSLC3LightPad 内部名称。
+
+工位预览
+
+选中站点后，在 Base Manager 面板查看对应方图。二号位显示固定架与蓝白活动塔，三号位显示展开的平台和红色吊车。图片是 Blender 效果图，实际飞船由玩家装配。若看到默认图案，请展开面板，确认 GameData/XichangHD 下有 XSLC2Site.png 和 XSLC3Site.png，并确认两个工位配置都已更新后重启游戏。
 
 操作
 
@@ -38,6 +42,7 @@ ENGLISH
 2. Close KSP. Back up any previous XichangHD folder outside the game. Remove legacy standalone XSLCLinks, XSLCCrown or XSLCShell copies from GameData if present.
 3. Merge the ZIP's GameData into the KSP root folder. Confirm that GameData/XichangHD/XSLCArtPad.mu exists. Restart KSP.
 4. In the VAB, open the Kerbal Konstructs list. Choose Xichang HD 2 for Pad 2 or Xichang HD for Pad 3. Search for XSLC in Structural to mount the shared XSLC-2/3 lighted deck. Install only one base. The internal part ID remains XSLC3LightPad.
+   In Base Manager, look for the twin towers at Pad 2 and the open platforms at Pad 3. The Blender previews show a KIU reference vehicle. If you see the default image, expand the panel and check that XSLC2Site.png and XSLC3Site.png are in GameData/XichangHD alongside the updated XSLC2Pad.cfg and Earth-Xichang.cfg. Restart KSP after installing the files.
 5. Leave KK edit mode. Find a black six-key cabinet just beyond the rail at Pad 2 or to the right of the Pad 3 stairs. The panels share state. Click again after the motion ends to reverse.
    Pad 2 starts clear. TOWER 2 brings the blue and white building forward with its crane and four lights. SWING 2 closes the five gallery pairs and deploys the red arms. HOIST 2 moves the bridge trolley and hook. Before staging, park the building at the far end and fold the galleries and arms back.
    Pad 3 uses DECKS, ARMS and CRANE. Open both platform layers, retract the arms, then turn the overhead crane clear. Check that your craft fits. Use KSP staging for ignition and clamp release.

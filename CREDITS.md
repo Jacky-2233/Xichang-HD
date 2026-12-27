@@ -10,6 +10,12 @@ This list identifies visual references and Poly Haven assets used for the scener
 - [KIU KCLV](https://spacedock.info/mod/3143) 由 Armo、Launcelot 和 Old_Copper 制作。[项目代码与说明](https://github.com/Armo00/KIU-Pack)。XSLC3LightPad.cfg 引用已安装的 KIU 圆台，新增灯架在独立的 DeckKit.mu 中。预览中的 KIU 载具和模型按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 署名。
 - 远景使用 [Sol](https://github.com/RSS-Reborn/Sol-Configs/wiki) 的游戏环境，详见 [Sol 的来源与许可](https://github.com/RSS-Reborn/Sol-Configs/blob/main/Sol-Configs/Credits-License.md)。林冠颜色参照地表采样，近山和道路另行建模。
 
+## KK 工位图 · 8.2.1
+
+`XSLC2Site.png` 展示二号工位固定架与活动塔，`XSLC3Site.png` 展示三号工位的展开平台和塔顶吊车。Jacky 使用本工程的双工位模型在 Blender 中渲染。两图均为 512 × 512 像素，画面中的 KIU 载具用来说明比例。KIU 署名与许可见上。
+
+Both previews were rendered in Blender by Jacky using this project’s models. The KIU vehicle is a scale reference. The images are provided under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). They illustrate the two pads in the KK Base Manager.
+
 ## 二号工位 · 8.2
 
 [中新社探访](https://www.chinanews.com/sh/shipin/cns/2019/04-23/news812849.shtml)和[央视新闻报道](https://news.youth.cn/gn/202112/t20211230_13371907.htm)用于区分活动勤务塔与固定脐带塔。此次按双塔形态重建，前者为蓝白色高塔，后者为敞开钢架。[卫星百科](https://sat.huijiwiki.com/wiki/%E8%A5%BF%E6%98%8C%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E4%B8%AD%E5%BF%83)及[早期现场报道](https://news.sohu.com/20061231/n247369405.shtml)用于交叉核对外轮廓和高低比例。活动塔沿既有游戏轨道移动 34 个场景单位，行程和速度均作了演示压缩。
@@ -73,4 +79,3 @@ The fixed galleries, the travelling tower and its overhead bridge have separate 
 | [多云天空](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | 4K HDRI | Blender 日景天空和环境反射 |
 
 原场景还使用 [Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock) 和 [Aerial Ground Rock](https://polyhaven.com/a/aerial_ground_rock) 等地表素材。Blender 预览和游戏截图包含另行安装的 KIU 及 Sol 素材。游戏安装包不含 KIU、Sol、KSP、KK 或 TU 的模型库或程序。第三方许可详见 [LICENSE.txt](LICENSE.txt)。
-

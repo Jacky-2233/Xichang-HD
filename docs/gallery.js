@@ -48,16 +48,19 @@ video.addEventListener('timeupdate',active);
 if(new URLSearchParams(location.search).get('lang')==='en'||!navigator.language.toLowerCase().startsWith('zh')&&new URLSearchParams(location.search).get('lang')!=='zh')english=true;
 lang();active();
 
-const shots=list('.detail'), viewer=one('#viewer');
+const galleries=[list('.detail'),list('.kk-open')], viewer=one('#viewer');
+let shots=galleries[0];
 let chosen=0;
 function showShot(id){
  chosen=(id+shots.length)%shots.length;
  const shot=shots[chosen];
- one('#enlarged').src=shot.querySelector('img').src;
+ const full=one('#enlarged');
+ full.src=shot.dataset.full || shot.querySelector('img').src;
+ full.alt=shot.dataset.full ? shot.querySelector('.label').textContent+' · KK Base Manager' : shot.querySelector('img').alt;
  one('#title').textContent=shot.querySelector('.tag').textContent+' · '+shot.querySelector('.label').textContent;
  if(!viewer.open)viewer.showModal();
 }
-shots.forEach((el,k)=>el.addEventListener('click',()=>showShot(k)));
+galleries.forEach(group=>group.forEach((el,k)=>el.addEventListener('click',()=>{shots=group;showShot(k)})));
 one('#prev').addEventListener('click',()=>showShot(chosen-1));
 one('#next').addEventListener('click',()=>showShot(chosen+1));
 one('#dismiss').addEventListener('click',()=>viewer.close());

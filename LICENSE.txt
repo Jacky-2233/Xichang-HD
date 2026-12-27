@@ -1,4 +1,4 @@
-Xichang HD 8.2.0   /   西昌高清发射场
+Xichang HD 8.2.1   /   西昌高清发射场
 Jacky (Jacky-2233)   ·   https://github.com/Jacky-2233/Xichang-HD
 
 ORIGINAL WORK  /  原创部分
@@ -23,6 +23,9 @@ CREDITS  /  来源
   https://github.com/Armo00/KIU-Pack
   https://spacedock.info/mod/3143
   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+• XSLC2Site.png and XSLC3Site.png are Blender renders by Jacky. They show KIU vehicles for scale and are provided under CC BY-NC-SA 4.0 with the KIU credits above. The images are included in the game package. The reference vehicles are not included.
+  XSLC2Site.png 与 XSLC3Site.png 由 Jacky 使用 Blender 渲染，图中的 KIU 样箭用于比例对照。两张图片按 CC BY-NC-SA 4.0 提供，KIU 署名见上。游戏包只收录这两张预览图，不附带样箭。
 
 • Sol by ballisticfox and RSS-Reborn contributors. Sol is installed separately. Its Earth scene provided in-game terrain and colour references. Xichang HD includes a locally modelled foreground and its own generated canopy texture and scatter mask. The site position is a visual adaptation for the game. No Sol height or colour DDS files are included.
   Sol 的地貌和色调用于游戏场景适配。近山网格、林冠贴图和植被遮罩在项目内生成。安装包未收录 Sol 原始高程图和卫星贴图。

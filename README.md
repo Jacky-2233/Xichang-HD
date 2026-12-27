@@ -2,13 +2,21 @@
 
 **Kerbal Space Program 1.12.5**　/　Sol Real　/　Kerbal Konstructs　/　KIU KCLV
 
-[下载 8.2.0 / Download ZIP](https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0.zip)　·　[SpaceDock](https://spacedock.info/mod/5041/Xichang%20HD)　·　[交互图册 / Gallery](https://jacky-2233.github.io/Xichang-HD/)　·　[50 秒实机演示 / Gameplay](https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0-Gameplay.mp4)　·　[Installation](INSTALL.txt)　·　[English](#english)
+[下载 8.2.1 / Download ZIP](https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.1/XichangHD-8.2.1.zip)　·　[SpaceDock](https://spacedock.info/mod/5041/Xichang%20HD)　·　[交互图册 / Gallery](https://jacky-2233.github.io/Xichang-HD/)　·　[8.2.0 实机演示 / Gameplay](https://github.com/Jacky-2233/Xichang-HD/releases/download/v8.2.0/XichangHD-8.2.0-Gameplay.mp4)　·　[Installation](INSTALL.txt)　·　[English](#english)
 
 ![西昌二号工位全景，左侧为固定钢架，右侧为活动勤务塔，远处为三号工位](docs/media/valley.jpg)
 
 *Blender 效果图。KIU 样箭仅作比例参考。 · Blender render with a KIU vehicle for scale.*
 
-在 VAB 的 **Kerbal Konstructs** 列表选择工位。二号位和三号位都可以发射。
+## 在 KK 里认工位 · Base Manager
+
+在装配间（VAB）打开 **Kerbal Konstructs**，选择站点后看 **Base Manager** 上方的预览图。二号位右侧有蓝白活动塔，三号位顶部有红色吊车。点击下图可查看对应的游戏界面。
+
+| 二号工位 · Xichang HD 2 | 三号工位 · Xichang HD |
+| --- | --- |
+| [![二号位的钢架和蓝白活动塔](GameData/XichangHD/XSLC2Site.png)](docs/media/kk2.png) | [![三号位的红色塔吊](GameData/XichangHD/XSLC3Site.png)](docs/media/kk3.png) |
+
+*两张图由本项目的 Blender 场景渲染，KIU 样箭用于对照比例。 · These renders use a KIU vehicle for scale. Select either preview to see it in KSP.*
 
 | 工位 · Pad | KK 站名 · Launch site | 发射前 · Before staging |
 | --- | --- | --- |
@@ -24,7 +32,7 @@
 ## 安装
 
 1. 预先安装 [ModuleManager](https://github.com/sarbian/ModuleManager/releases)、[实尺 Sol](https://github.com/RSS-Reborn/Sol-Configs/wiki)、[Kerbal Konstructs](https://github.com/KSP-RO/Kerbal-Konstructs/releases)、[KIU 中国运载火箭包 KCLV](https://spacedock.info/mod/3143) 及相应依赖。请使用实尺配置。可选装 [Textures Unlimited](https://github.com/KSPModStewards/TexturesUnlimited/releases) 获得金属度和光滑度效果。
-2. 关闭游戏，备份并移走旧的 `XichangHD`。下载发行页的 `XichangHD-8.2.0.zip`，将其中的 `GameData` 合并到游戏根目录。确认能找到 `GameData/XichangHD/XSLCArtPad.mu`。
+2. 关闭游戏，备份并移走旧的 `XichangHD`。下载发行页的 `XichangHD-8.2.1.zip`，将其中的 `GameData` 合并到游戏根目录。确认能找到 `GameData/XichangHD/XSLCArtPad.mu`。
 3. 在装配间的结构分类搜索 **XSLC**。带灯的 **XSLC-2/3** 发射架已引用 KIU 圆台，只需安装一个底座。它的 4 盏工作灯由部件菜单或灯光动作组控制。
 
 ## 六个开关 · Controls
@@ -50,7 +58,7 @@
 
 ## English
 
-Launch from **Xichang HD 2** for Pad 2 or **Xichang HD** for Pad 3 in the Kerbal Konstructs VAB menu. Both sites have independent spawn points. The moving tower carries a working bridge crane. The assembly hall, roads and wooded hills share a valley with both pads. At dusk, 46 automatic lights illuminate the site.
+Launch from **Xichang HD 2** for Pad 2 or **Xichang HD** for Pad 3 in the Kerbal Konstructs VAB menu. In **Base Manager**, look for the blue and white mobile tower at Pad 2 and the red roof crane at Pad 3. [View the two panels](https://jacky-2233.github.io/Xichang-HD/?lang=en#pads). Both sites have independent spawn points. The moving tower carries a working bridge crane. The assembly hall, roads and wooded hills share a valley with both pads. At dusk, 46 automatic lights illuminate the site.
 
 Install KSP 1.12.5, ModuleManager, real-scale Sol, Kerbal Konstructs, KIU KCLV and their dependencies first. Textures Unlimited is optional. Close the game, back up any previous XichangHD installation and merge the release ZIP’s **GameData** folder into the game root. See [INSTALL.txt](INSTALL.txt) for links and troubleshooting.
 
